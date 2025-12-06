@@ -1,0 +1,17 @@
+﻿@page "/1033_EventList"
+@model EventManagementSystem_1033.Pages._1033_EventListModel
+
+@{
+    ViewData["Title"] = "Event List 1033";
+}
+
+<h1>Mock Event List (1033)</h1>
+
+<p>Current Date &amp; Time: @DateTime.Now.ToString("dddd, MMM dd yyyy hh:mm tt")</p>
+
+<ul>
+    @foreach (var title in Model.MockEvents)
+    {
+        <li>@title</li>
+    }
+</ul>

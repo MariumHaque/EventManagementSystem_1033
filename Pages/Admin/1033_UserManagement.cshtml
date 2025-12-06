@@ -1,0 +1,28 @@
+﻿@page
+@model EventManagementSystem_1033.Pages.Admin._1033_UserManagementModel
+
+@{
+    ViewData["Title"] = "User Management 1033";
+}
+
+<h1 class="mb-4">User Management (1033)</h1>
+
+<p>This page shows all registered users.</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Email</th>
+            <th>User Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model.Users)
+        {
+            <tr>
+                <td>@user.Email</td>
+                <td>@user.UserName</td>
+            </tr>
+        }
+    </tbody>
+</table>

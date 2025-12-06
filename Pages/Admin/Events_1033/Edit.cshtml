@@ -1,0 +1,61 @@
+﻿@page
+@model EventManagementSystem_1033.Pages.Admin.Events_1033.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "/Pages/Shared/_AdminLayout.cshtml";
+}
+
+<h1>Edit</h1>
+
+<h4>_1033_Event</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="_1033_Event.Id" />
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="_1033_Event.Title" class="control-label"></label>
+                <input asp-for="_1033_Event.Title" class="form-control" />
+                <span asp-validation-for="_1033_Event.Title" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="_1033_Event.Date" class="control-label"></label>
+                <input asp-for="_1033_Event.Date" class="form-control" />
+                <span asp-validation-for="_1033_Event.Date" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="_1033_Event.IsCanceled" /> @Html.DisplayNameFor(model => model._1033_Event.IsCanceled)
+                </label>
+            </div>
+            <div class="form-group">
+                
+                <label asp-for="_1033_Event.VenueId" class="control-label"></label>
+                <input asp-for="_1033_Event.VenueId" class="form-control" />
+                <span asp-validation-for="_1033_Event.VenueId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label asp-for="_1033_Event.Notes" class="control-label"></label>
+                <input asp-for="_1033_Event.Notes" class="form-control" />
+                <span asp-validation-for="_1033_Event.Notes" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
